@@ -107,7 +107,24 @@
   --op:#ec4899;
   --eq:linear-gradient(135deg,#ec4899 0%,#8b5cf6 100%);
 }
-[data-theme="nord"]{
+[data-theme="sunny"]{
+  --bg:#faf9f0;
+  --card:#ffffff;
+  --card2:#fffbf0;
+  --border:rgba(0,0,0,0.08);
+  --accent:#fbbf24;
+  --accent2:#f59e0b;
+  --accent-glow:rgba(251,191,36,0.35);
+  --text:#78350f;
+  --muted:#92400e;
+  --dim:#b45309;
+  --btn:#fef3c7;
+  --btn-hover:#fde68a;
+  --btn-active:#fcd34d;
+  --op:#fbbf24;
+  --eq:linear-gradient(135deg,#fbbf24 0%,#f59e0b 100%);
+}
+[data-theme="amoled"]{
   --bg:#242933;
   --card:#2e3440;
   --card2:#3b4252;
@@ -302,8 +319,8 @@ body::before{
 .kbtn.op{background:rgba(109,91,255,0.1); color:var(--accent); border-color:rgba(109,91,255,0.2); font-size:22px}
 .kbtn.op.active{background:var(--accent); color:white}
 .kbtn.eq{
-  background:var(--eq); color:white; border:none;
-  box-shadow:0 8px 20px var(--accent-glow); font-size:26px;
+  background:#dc2626; color:white; border:none;
+  box-shadow:0 8px 20px rgba(220,38,38,0.4); font-size:26px;
 }
 .kbtn.eq:active{transform:scale(0.97)}
 .kbtn.func{font-size:14px; font-weight:600; color:var(--muted)}
